@@ -16,6 +16,6 @@ MIT.
 
 ## Tactord token
 
-Ticker: **$TACTORD**
+Ticker: **$TAC**
 
 For project information, see the [official profile](https://github.com/tactordagents).
