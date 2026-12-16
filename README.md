@@ -1,5 +1,9 @@
 # Tactord Specifications
 
+<p><img src="https://raw.githubusercontent.com/tactordagents/Tactord/main/public/tactord.svg" width="42" alt="Tactord mark"></p>
+
+[Website](https://tactord.com) · [Ecosystem](https://github.com/tactordagents) · [Changelog](CHANGELOG.md)
+
 Versioned descriptions of the implemented CRE model and proposed future coordination architecture.
 
 - [CRE-001: Single-resource allocation](specs/CRE-001.md) — implemented reference model.
